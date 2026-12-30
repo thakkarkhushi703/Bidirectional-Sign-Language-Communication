@@ -12,9 +12,9 @@ The converter works both ways in multiple languages:
 
 | Language | Sign to Text/Speech | Text/Speech to Sign |
 |:---|:---:|:---:|
-| **English** | **True** | **True** |
-| **Hindi (हिन्दी)** | **True** | **True** |
-| **Gujarati (ગુજરાતી)** | **True** | **True** |
+| **English** | ✔️ | ✔️ |
+| **Hindi (हिन्दी)** | ✔️ | ✔️ |
+| **Gujarati (ગુજરાતી)** | ✔️ | ✔️ |
 
 ## Problem statement
 
@@ -35,27 +35,27 @@ The converter works both ways in multiple languages:
 
 **Sign to Text/Speech**
 
-`Camera, then Gesture recognition, then Sentence structuring, then Text, then Speech`
+`Camera → Gesture recognition → Sentence structuring → Text → Speech`
 
 **Text/Speech to Sign**
 
-`Text or voice, then Speech-to-text (if spoken), then Text to sign, then 3D avatar`
+`Text or voice → Speech-to-text (if spoken) → Text to sign → 3D avatar`
 
 ## User roles
 
 | Feature | Signing user | Hearing user | Admin |
 |:---|:---:|:---:|:---:|
 | **Communication** | | | |
-| Capture signs with camera | **True** | False | False |
-| Type or speak messages | False | **True** | False |
-| View translations | **True** | **True** | False |
-| View 3D avatar | False | **True** | False |
+| Capture signs with camera | ✔️ | | |
+| Type or speak messages | | ✔️ | |
+| View translations | ✔️ | ✔️ | |
+| View 3D avatar | | ✔️ | |
 | **History** | | | |
-| View and pin history | **True** | **True** | False |
+| View and pin history | ✔️ | ✔️ | |
 | **Management** | | | |
-| Manage user accounts | False | False | **True** |
-| Manage signs | False | False | **True** |
-| View logs and reports | False | False | **True** |
+| Manage user accounts | | | ✔️ |
+| Manage signs | | | ✔️ |
+| View logs and reports | | | ✔️ |
 
 Users can sign up and log in. **Live real-time mode requires authentication**.
 
@@ -75,7 +75,10 @@ Users can sign up and log in. **Live real-time mode requires authentication**.
 
 ## Market research
 
-We interviewed teachers and principals, ran a **paper survey** at Mamtamandir and Umang School, and collected **70 online survey responses**. The feedback from the schools was positive.
+- **Online survey:** collected **70 responses**.
+- **Paper survey:** conducted at Mamtamandir and Umang School.
+- **Interviews:** spoke with teachers and principals.
+- **Feedback:** the response from the schools was positive.
 
 ### Similar solutions
 
@@ -99,5 +102,3 @@ BSLC aims to combine **live two-way conversation, structured NLP output and came
 - DEPwD, Government of India: resources on Indian Sign Language
 - Joshi, A., Agrawal, S., & Modi, A.: *ISLTranslate: Dataset for Translating Indian Sign Language* (2023)
 - Joshi, A. et al.: *iSign: A Benchmark for Indian Sign Language Processing* (2024)
-# Bidirectional-Sign-Language-Communication
-Bidirectional communication platform for Deaf and Hearing people
