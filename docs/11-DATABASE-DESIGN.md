@@ -8,7 +8,8 @@ The database stores account details, translated phrases and the sign dictionary.
 
 ## 11.2 Entity-Relationship Diagram
 
-![Entity-relationship diagram][er-diagram]
+<img width="2000" height="1264" alt="sign_language_erd_with_relationships" src="https://github.com/user-attachments/assets/56ce4365-3a3f-4672-93fe-199e2a5e3400" />
+
 
 The diagram shows the three tables of the system. A user makes many history entries. A history entry can use many signs, and a sign can be used in many history entries. This many-to-many relationship will need a linking table when the database is implemented.
 
