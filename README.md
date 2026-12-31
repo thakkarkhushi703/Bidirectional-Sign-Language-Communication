@@ -73,7 +73,6 @@ npm install
 npm run dev
 ```
 
-Without a backend, any email and password will log you in and sample data is shown.
 
 ## Documentation Index
 
