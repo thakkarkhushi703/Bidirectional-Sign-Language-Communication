@@ -54,7 +54,7 @@ This document is intended for:
 | 7 | Features of the System | User-wise features, common features, and security features. |
 | 8 | Users of the System | User roles and their permissions. |
 | 9 | Architecture Diagram | Overall system architecture and design decisions. |
-| 10 | UML Diagrams | Class, use case, sequence, and activity diagrams. |
+| 10 | UML Diagrams | Class, use case, and activity diagrams. |
 | 11 | Database Design | Database structure, ER diagram, and data dictionary. |
 | 12 | GUI Design | User interface designs and application screens. |
 | 13 | MIS Reports Design | Management information reports and their layouts. |
